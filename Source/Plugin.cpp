@@ -14,8 +14,8 @@ static const Rhythm rhythms[] = {
  {"Peak",           "..XxX.x...XxX.xx"}, {"Final",          ".xXx.xXx..XxXXXX"}
 };
 // Lineas de notas: semitonos sobre la tonica (frigio), una por tiempo, 4 compases
-struct Line { const char* name; int n[16]; };
-static const Line lines[] = {
+struct BassLine { const char* name; int n[16]; };
+static const BassLine lines[] = {
  {"Tonica",     {0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0}},
  {"Frigia",     {0,0,0,0, 0,0,0,1, 0,0,0,0, 0,0,1,1}},
  {"Oscura",     {0,0,0,0, -4,-4,-4,-4, -2,-2,-2,-2, 0,0,0,1}},
